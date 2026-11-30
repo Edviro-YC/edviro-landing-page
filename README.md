@@ -99,3 +99,20 @@ Release order: publish the blog origin with legacy redirects disabled, publish t
 ### What's new strip
 
 The homepage shows the three latest product updates below the closing demo section (`src/components/WhatsNewStrip.vue`). The updates are written and approved elsewhere and published by the blog at `/blog/whats-new/`; this site only reads the blog's JSON feed, `/blog/whats-new.json`, in the browser after the page loads (same origin through the `/blog/*` proxy, on production and deploy previews). The build fetches nothing, so it can never fail or go stale because of the blog, and a new update appears here as soon as the blog deploys. If the feed is empty, slow (4 s timeout), unreachable, or malformed, the strip stays hidden; items are validated and only links into `/blog/whats-new/` are rendered. The prerendered HTML has no strip, which is fine: the updates' indexable home is the blog. It sits after `#demo` so that appearing late never shifts a visitor who arrived at `/#demo`. In `npm run dev` there is no `/blog` proxy, so the strip stays hidden. The footer's Resources column links to `/blog/whats-new/` either way.
+
+### AI agent routing (AEO)
+
+`netlify/edge-functions/aeo-router.ts` can serve AI assistants and AI crawlers (ChatGPT, Claude, Perplexity, Mistral, Meta, Amazon, Common Crawl and others; see `netlify/aeo/agents.ts`) a simplified copy of the page they asked for: same URL, same visible content, no scripts, menus or interactive chrome. The simplified pages are built by the private `Edviro-YC/edviro-aeo` repo, whose build fails if a page says anything the human page does not visibly say. Googlebot, Bingbot and every other search crawler, link previews, browser-driving agents and people always get the normal page; people never invoke the function at all (it only runs for AI user agents).
+
+It is **off by default**. Netlify environment variables (Functions scope), set per deploy context:
+
+| Variable | Values | Effect |
+|---|---|---|
+| `AEO_ROUTING` | `off` (default), `pilot`, `all` | `pilot` routes only `DEFAULT_PILOT_PATHS` in `netlify/aeo/route.ts`; `all` routes every page path |
+| `AEO_ORIGIN` | `https://<edviro-aeo site>.netlify.app` | Where agent pages come from; routing stays off without it |
+| `AEO_PILOT_PATHS` | comma-separated paths | Overrides the pilot list |
+| `AEO_TIMEOUT_MS` | 100–10000 (default 1500) | Agent-page fetch timeout |
+| `AEO_REQUIRE_SOURCE_MATCH` | `on` (default), `off` | Serve an agent page only if it was built from the human page's current ETag; set `off` only on deploy previews |
+| `AEO_POSTHOG` | `off` (default), `on` | Send `ai_agent_request` {agent, path, variant, reason} to PostHog for every AI-agent page request, routed or not |
+
+Every failure (timeout, error, non-200 on either side, or an agent page built from an older human page) serves the human page. Responses the function touches carry `Vary: User-Agent` and `x-edviro-aeo` (`aeo; agent=gptbot; mode=pilot` or `human; agent=gptbot; reason=...`). Check it with `curl -sI -A 'GPTBot/1.4' https://edviro.com/work-orders/ | grep -i x-edviro-aeo`; a browser or `-A Googlebot/2.1` must show no such header. Run `npm run test:edge` after changing anything under `netlify/`.
