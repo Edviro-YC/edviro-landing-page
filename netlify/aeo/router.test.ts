@@ -20,7 +20,7 @@ beforeEach(() => {
   fetched = []
   captured = []
   aeoResponse = async () => new Response('<html><body><main><h1>Agent view</h1></main></body></html>', {
-    headers: { 'content-type': 'text/html; charset=UTF-8', 'x-aeo-source-etag': ETAG },
+    headers: { 'content-type': 'text/html; charset=UTF-8', 'x-aeo-source-etag': ETAG, 'x-robots-tag': 'noindex, nofollow' },
   })
   ;(globalThis as any).Netlify = { env: { get: (name: string) => vars[name] } }
   globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
@@ -82,6 +82,7 @@ test('pilot path + AI agent + matching source: agent view with Vary and debug he
   assert.equal(res.headers.get('vary'), 'User-Agent')
   assert.equal(res.headers.get('x-edviro-aeo'), 'aeo; agent=gptbot; mode=pilot')
   assert.equal(res.headers.get('x-aeo-source-etag'), null, 'origin headers are not passed through')
+  assert.equal(res.headers.get('x-robots-tag'), null, 'the origin is noindex; forwarding that header would drop edviro.com pages from AI search')
   assert.deepEqual(fetched, ['https://edviro-aeo.netlify.app/work-orders/'])
   assert.equal(ctx.calls[0].headers.get('if-none-match'), null, 'human fetch is unconditional')
 })
