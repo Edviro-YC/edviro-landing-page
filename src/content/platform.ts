@@ -622,14 +622,13 @@ const pages: ContentPage[] = [
       },
       {
         type: 'panels',
-        title: 'What we’ve measured so far',
-        intro: 'Edviro has saved customers $500K and runs at 134 sites.',
+        title: 'What Edviro detects and how it verifies savings',
         panels: [
           {
             tag: 'Detected',
-            title: '$400,000 in gas overbilling',
-            text: 'At one high school, Edviro detected $400,000 in gas overbilling against its weather-adjusted baseline.',
-            link: ['See customer results', '/results'],
+            title: '$400,000 in gas overbilling detected at one high school',
+            text: 'Edviro flagged the discrepancy against the school’s weather-adjusted baseline.',
+            link: ['See customer stories', '/results/#customer-stories'],
           },
           {
             tag: 'Method',

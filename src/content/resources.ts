@@ -97,8 +97,8 @@ const pages: ContentPage[] = [
             title: 'By industry',
             items: [
               [
-                'What results has Edviro verified?',
-                'We’ve saved customers $500K and run at 134 sites. At one high school, we detected $400,000 in gas overbilling against its weather-adjusted baseline. Most of our work so far is in schools.',
+                'What has Edviro found at customer sites?',
+                'At one high school, Edviro detected $400,000 in gas overbilling against a weather-adjusted baseline. At another school, Edviro caught a solar outage, helping the school avoid about $10,000 in demand charges.',
               ],
               [
                 'How does occupancy-based control work?',

@@ -71,36 +71,10 @@ export const SOLUTION_REAL_ESTATE_PATH = '/solutions/real-estate/'
 export const SOLUTION_HEALTHCARE_PATH = '/solutions/healthcare/'
 export const SOLUTION_CONSTRUCTION_PATH = '/solutions/construction/'
 
-/*
- * Published proof figures. Each is a public claim, so each has an owner and a
- * source, and every page that repeats a figure imports it from here so the
- * numbers cannot drift apart (EducationProof, the Book-a-demo / FAQ / school
- * energy FAQ answers, and the M&V page). public/llms.txt ("Results") repeats
- * the two education figures as static text: update it in the same commit.
- * Re-confirm before each deploy; never add a figure from a conversational
- * estimate.
- *
- * Owner: Tanuj (founder).
- * - EDU_VERIFIED_SAVINGS — cumulative verified savings for education
- *   customers. Source: customer savings ledger + M&V reports. First published
- *   2026-06-30 (commit 369247c). Record the ledger export and as-of date here
- *   when re-confirmed.
- * - EDU_LIVE_SITES — live school sites in the schools registry. Source:
- *   registry count on 2026-08-25 (commit 797ea60, same commit as the district
- *   logos). Re-count before each deploy.
- *
- * MV_HEADLINE_RESULT (the 21.4% high-school result) was removed on 2026-11-11
- * at Hursh's request; the pages now cite the $400K gas overbilling detected
- * at one high school, written as text in src/content.
- */
-/*
- * 2026-11-10: raised from $400K / 34 to the figures Hursh gave for the
- * redesign. Not yet re-confirmed against the savings ledger and the schools
- * registry: do that before deploying. The redesigned pages in src/content
- * repeat both figures as text, so change them there in the same commit.
- */
-export const EDU_VERIFIED_SAVINGS = '$500K'
-export const EDU_LIVE_SITES = 134
+// Owner: Tanuj. Public footprint wording approved on 2026-11-30, rounded
+// from the 134 live sites Hursh provided for the November redesign. Keep
+// the static footprint line in public/llms.txt in sync with this value.
+export const BUILDINGS_ON_EDVIRO = '130+'
 // 2026-11-12: square feet under management across live sites, figure from Hursh.
 export const SQFT_UNDER_MANAGEMENT = '20M'
 

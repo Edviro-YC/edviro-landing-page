@@ -403,6 +403,12 @@
   max-width: 35em;
 }
 
+.nd .hero-proof {
+  margin-top: 22px;
+  font-size: 18px;
+  color: var(--ink);
+}
+
 .nd .actions {
   margin-top: 32px;
   display: flex;
@@ -674,6 +680,10 @@
 /* Stats */
 .nd .stats {
   padding: 72px 0 96px;
+}
+
+.nd .stats .stat-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .nd .stat-row {
@@ -968,28 +978,7 @@
   max-width: 38em;
 }
 
-/* Results */
-.nd .tabs {
-  display: flex;
-  gap: 6px;
-  margin-top: 36px;
-  flex-wrap: wrap;
-}
-
-.nd .tabs span {
-  font-size: 14px;
-  padding: 7px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  color: var(--mute);
-}
-
-.nd .tabs span.on {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #fff;
-}
-
+/* Featured customers */
 .nd .customers {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -997,17 +986,11 @@
   margin-top: 24px;
 }
 
-.nd .customers a {
-  display: block;
+.nd .customers > div {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--r);
   padding: 30px 30px 28px;
-  transition: border-color .15s;
-}
-
-.nd .customers a:hover {
-  border-color: var(--ink);
 }
 
 .nd .customers b {
@@ -1023,20 +1006,13 @@
 }
 
 .nd .customers em {
-  display: flex;
-  justify-content: space-between;
+  display: block;
   margin-top: 44px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
   font-style: normal;
   font-size: 14px;
   color: var(--mute);
-}
-
-.nd .customers em u {
-  text-decoration: none;
-  color: var(--ink);
-  font-weight: 500;
 }
 
 /* Integrations: vendor wall and free modules */

@@ -38,7 +38,7 @@ import trane from '@/assets/img/vendors/trane.svg'
 import tridium from '@/assets/img/vendors/tridium.svg'
 import { usePageSeo } from '@/seo/usePageSeo'
 import { faqLd, organizationLd, softwareApplicationLd, websiteLd } from '@/seo/jsonld'
-import { EDU_LIVE_SITES, EDU_VERIFIED_SAVINGS, SQFT_UNDER_MANAGEMENT } from '@/seo/site'
+import { BUILDINGS_ON_EDVIRO, SQFT_UNDER_MANAGEMENT } from '@/seo/site'
 
 /*
  * The product screen, loop and platform visuals on this page are illustrative:
@@ -90,11 +90,7 @@ const fixes: { title: string; meta: string; status: keyof typeof status }[] = [
   },
 ]
 
-const stats = [
-  [EDU_VERIFIED_SAVINGS, 'Savings'],
-  [String(EDU_LIVE_SITES), 'Sites'],
-  [SQFT_UNDER_MANAGEMENT, 'Sq ft under management'],
-]
+const stats = [[SQFT_UNDER_MANAGEMENT, 'Sq ft under management']]
 
 // The four platform pillars, one card each. On wide screens the cards stick
 // and stack as you scroll; everywhere else they sit one under another.
@@ -163,8 +159,8 @@ const buildings = [
     day: campusesDay,
     night: campusesNight,
     spots: [
-      { label: `${EDU_LIVE_SITES} sites`, style: { left: '42%', top: '34%' } },
-      { label: `${EDU_VERIFIED_SAVINGS} saved`, style: { right: '14%', top: '70%' }, flip: true },
+      { label: 'HVAC schedules', style: { left: '42%', top: '34%' } },
+      { label: 'Utility bills tracked', style: { right: '14%', top: '70%' }, flip: true },
     ],
   },
   {
@@ -325,7 +321,7 @@ usePageSeo({
   title: 'Put your facilities on autopilot | Edviro',
   titleTemplate: null,
   description:
-    'Facilities management software that catches problems, drafts work orders for approval, and verifies the fix. Put your facilities on autopilot with Edviro.',
+    `Edviro flags building problems, drafts work orders for your team to approve, and verifies the fix. Used in ${BUILDINGS_ON_EDVIRO} buildings.`,
   path: '/',
   jsonLd: [organizationLd(), websiteLd(), softwareApplicationLd(), faqLd(faqs)],
 })
@@ -473,17 +469,17 @@ onBeforeUnmount(() => {
     <div class="hero intro">
       <div class="wrap">
         <h1>
-          <span class="hl">Infrastructure that runs itself.</span
-          ><span class="hl accent">Put your facility on autopilot.</span>
+          <span class="hl">Find building problems.</span>
+          <span class="hl accent">Verify the fix.</span>
         </h1>
         <p class="nd-lede">
-          Edviro is facilities management software that catches building problems, drafts work
-          orders for your team to approve, and verifies the fix, so you can reduce waste
-          and keep facilities running.
+          Edviro is facilities management software that flags issues in your building data, drafts
+          work orders for your team to approve, and checks that the fix held.
         </p>
+        <p class="hero-proof"><strong>{{ BUILDINGS_ON_EDVIRO }} buildings</strong> on Edviro</p>
         <div class="actions">
           <DemoButton />
-          <a class="nd-btn ghost" href="#how">See how it works</a>
+          <SiteLink class="nd-btn ghost" href="/results/#customer-stories">See customer stories</SiteLink>
         </div>
 
         <!-- Illustrative product screen -->
@@ -918,20 +914,17 @@ onBeforeUnmount(() => {
 
     <section id="results">
       <div class="wrap">
-        <div class="label">Results</div>
-        <h2>Featured customers <span>and verified outcomes.</span></h2>
-        <div class="tabs">
-          <span class="on">Education</span>
-          <span>Data centers</span>
-          <span>Commercial</span>
-          <span>More</span>
-        </div>
+        <div class="label">Education</div>
+        <h2>Featured school districts</h2>
         <div v-reveal class="customers">
-          <SiteLink v-for="[short, name, type] in customers" :key="short" href="/results">
+          <div v-for="[short, name, type] in customers" :key="short">
             <b>{{ short }}</b>
             <span>{{ name }}</span>
-            <em>{{ type }} <u>See the results →</u></em>
-          </SiteLink>
+            <em>{{ type }}</em>
+          </div>
+        </div>
+        <div class="actions">
+          <SiteLink class="nd-btn ghost" href="/results/#customer-stories">See customer stories</SiteLink>
         </div>
       </div>
     </section>
