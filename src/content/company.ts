@@ -1,4 +1,5 @@
 import foundersAtYc from '@/assets/img/founders-yc.jpg'
+import { BUILDINGS_ON_EDVIRO } from '@/seo/site'
 import type { ContentPage } from './types'
 
 const YC_JOBS = 'https://www.ycombinator.com/companies/edviro/jobs'
@@ -8,20 +9,19 @@ const pages: ContentPage[] = [
     path: '/about',
     title: 'About | Edviro',
     description:
-      'Edviro started with one high school’s facilities team in Northern California. It now runs at 134 sites and is part of Y Combinator’s Summer 2026 batch.',
+      `Edviro started with one high school’s facilities team in Northern California. It now runs in ${BUILDINGS_ON_EDVIRO} buildings and is part of Y Combinator’s Summer 2026 batch.`,
     hero: {
       label: 'About',
       title: 'About Edviro',
-      lede: 'Edviro started with one high school’s facilities team in Northern California. Today we run at 134 sites, we’re based in San Francisco, and we’re part of Y Combinator’s Summer 2026 batch.',
+      lede: 'Edviro started with one high school’s facilities team in Northern California. We’re based in San Francisco and are part of Y Combinator’s Summer 2026 batch.',
       secondary: ['Meet the founders', '#team'],
     },
     sections: [
       {
         type: 'stats',
         items: [
+          [BUILDINGS_ON_EDVIRO, 'Buildings on Edviro'],
           ['2025', 'Founded'],
-          ['134', 'Sites'],
-          ['$500K', 'Saved for customers'],
           ['S26', 'Y Combinator batch'],
         ],
       },

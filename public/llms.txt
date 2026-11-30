@@ -81,7 +81,7 @@ Modern BMS integrations, legacy controls, utility portals (including PG&E Green 
 - [Universities and campuses](https://edviro.com/solutions/schools/higher-ed/): Edviro for central plants, labs, housing, and large building portfolios.
 - [Data center capacity and cooling](https://edviro.com/solutions/data-centers/cooling/): A calibrated model of cooling headroom per pod, and what-if tests before changes.
 - [Data center alarm diagnosis](https://edviro.com/solutions/data-centers/alarm-diagnosis/): Related alarms grouped into the fault behind them, with a fix for an operator to approve.
-- [Customer results](https://edviro.com/results/): What Edviro has measured so far.
+- [Customer stories](https://edviro.com/results/#customer-stories): What school facilities teams found with Edviro.
 - [M&V methodology](https://edviro.com/results/methodology/): How a baseline is built, how a saving is measured, and when it is counted.
 - [Glossary](https://edviro.com/glossary/): Short definitions of facilities, energy, and data center terms.
 - [Careers](https://edviro.com/careers/): Open roles.
@@ -107,14 +107,17 @@ Modern BMS integrations, legacy controls, utility portals (including PG&E Green 
 - Pricing is quoted per connected site and scoped to what you turn on, so teams only pay for the part they use. Exact pricing is worked out on the demo call.
 - Start where the pain is and expand when the last step has paid for itself. Nothing is bundled, there is no per-seat licensing, and there is no hardware install project before the first findings.
 
-## Results (education customers)
+## Edviro's footprint
 
-All published results come from Edviro's education deployments.
-
-- $500K saved for education clients to date.
-- 134 sites live and expanding.
+- 130+ buildings on Edviro.
 - Featured education customers include Palo Alto Unified School District and Los Gatos-Saratoga Union High School District.
-- 24/7 monitoring and follow-up across every connected site.
+
+## Customer stories
+
+- Edviro detected $400,000 in gas overbilling at one high school against a weather-adjusted baseline.
+- One school avoided about $10,000 in demand charges after Edviro detected a solar outage.
+- Edviro flagged nine HVAC zones scheduled to run through Thanksgiving break and drafted a work order.
+- At one high school, an afternoon peak during a heat wave set a $60,000 demand charge.
 
 ## Contact
 

@@ -5,54 +5,35 @@ const pages: ContentPage[] = [
     path: '/results',
     title: 'School Facility Energy Savings Results',
     description:
-      'Explore measured school facility energy savings from Edviro, how results are verified and the conditions behind them. Read the measurement methodology.',
+      'Read how school facilities teams used Edviro to detect gas overbilling, catch a solar outage and flag HVAC waste. See how Edviro verifies energy savings.',
     hero: {
       crumbs: [],
       label: 'Customer results',
-      title: 'What Edviro has measured so far',
-      lede: 'Edviro has saved customers $500K and runs at 134 sites. At one high school, it detected $400,000 in gas overbilling against its weather-adjusted baseline.',
+      title: 'What school facilities teams found with Edviro',
+      lede: 'See how school facilities teams uncovered utility billing discrepancies, caught a solar outage and flagged HVAC schedules set to run during break.',
       secondary: ['How we measure savings', '/results/methodology'],
     },
     sections: [
       {
-        type: 'answer',
-        question: 'What results has Edviro delivered?',
-        answer:
-          'Edviro has saved customers $500K and runs at 134 sites. At one high school, it detected $400,000 in gas overbilling against its weather-adjusted baseline. We count a saving only after the meter confirms it, and we check again over 90 days to see that it held.',
-      },
-      {
-        type: 'stats',
-        title: 'The numbers so far',
-        items: [
-          ['$500K', 'Saved for customers'],
-          ['134', 'Sites'],
-          ['$400K', 'Gas overbilling detected at one high school'],
-        ],
-      },
-      {
         type: 'cards',
-        title: 'Case studies',
-        intro: 'Four scenarios from sites running Edviro.',
+        id: 'customer-stories',
+        title: 'Customer stories',
         cards: [
           {
-            tag: 'Education',
-            title: '$400,000 in gas overbilling',
-            text: 'At one high school, Edviro detected $400,000 in gas overbilling, measured against the school’s weather-adjusted baseline.',
+            title: '$400,000 in gas overbilling detected at one high school',
+            text: 'Edviro flagged the discrepancy against the school’s weather-adjusted baseline.',
           },
           {
-            tag: 'Education',
-            title: 'A solar array that went offline',
-            text: 'At one district, a school’s solar array stopped producing and nobody had been alerted. Edviro caught it, which saved about $10,000 in demand charges.',
+            title: 'A solar outage caught and about $10,000 in demand charges avoided',
+            text: 'A school’s solar array stopped producing without triggering an alert. Edviro spotted the outage.',
           },
           {
-            tag: 'Education',
-            title: 'HVAC set to run through Thanksgiving break',
+            title: 'HVAC scheduled to run through Thanksgiving break',
             text: 'At one school, nine zones were scheduled to run until 9 PM through the break, holding 66 to 71°F. Edviro flagged it and drafted a work order for the maintenance team.',
           },
           {
-            tag: 'Education',
-            title: 'One afternoon that set the bill',
-            text: 'During a September heat wave, one high school peaked at 710 kW against its usual 320 to 500 kW. That single peak set a $60,000 demand charge, more than the $24,000 its solar had offset.',
+            title: 'One afternoon set a $60,000 demand charge',
+            text: 'During a September heat wave, one high school peaked at 710 kW against its usual 320 to 500 kW. That single peak set the charge, which exceeded the $24,000 its solar had offset.',
           },
         ],
       },
@@ -60,10 +41,6 @@ const pages: ContentPage[] = [
         type: 'faq',
         title: 'Common questions',
         items: [
-          [
-            'How much has Edviro saved its customers?',
-            '$500K so far, measured against each building’s baseline. Edviro runs at 134 sites.',
-          ],
           [
             'How are Edviro’s savings verified?',
             'We measure each fix and project against a baseline adjusted for weather and schedule, then re-check over 90 days to see that the saving held. The M&V methodology page explains the method.',

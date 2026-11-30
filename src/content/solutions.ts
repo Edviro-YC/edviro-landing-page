@@ -1,3 +1,4 @@
+import { BUILDINGS_ON_EDVIRO } from '@/seo/site'
 import type { ContentPage } from './types'
 
 const pages: ContentPage[] = [
@@ -11,7 +12,7 @@ const pages: ContentPage[] = [
       label: 'Education',
       title: 'Edviro for schools and campuses',
       lede: 'Edviro started in Northern California schools. The founder built a dashboard for his own high school’s facilities team, and it spread to more schools from there. Today it reads a district’s meters, BMS and utility bills, flags waste when it starts, drafts the fix and checks the meter after the work is done. Your team approves every change.',
-      secondary: ['How we verify savings', '/results/methodology'],
+      secondary: ['See customer stories', '/results/#customer-stories'],
       note: 'No new hardware. Works with the controls you have. Every change approved by a person.',
     },
     sections: [
@@ -19,8 +20,7 @@ const pages: ContentPage[] = [
         type: 'stats',
         label: 'Edviro so far (backed by Y Combinator)',
         items: [
-          ['$500K', 'Saved for customers'],
-          ['134', 'Sites company-wide'],
+          [BUILDINGS_ON_EDVIRO, 'Buildings on Edviro company-wide'],
           ['PAUSD', 'Palo Alto Unified School District'],
           ['LGSUHSD', 'Los Gatos-Saratoga Union High School District'],
         ],
@@ -138,9 +138,9 @@ const pages: ContentPage[] = [
             href: '/capital-planning',
           },
           {
-            title: 'Customer results',
-            text: 'What Edviro has measured at customer sites so far.',
-            href: '/results',
+            title: 'Customer stories',
+            text: 'See how school facilities teams uncovered billing discrepancies and caught energy waste.',
+            href: '/results/#customer-stories',
           },
         ],
       },
