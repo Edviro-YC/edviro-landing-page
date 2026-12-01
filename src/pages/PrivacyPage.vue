@@ -38,7 +38,7 @@ usePageSeo({
       <div style="max-width: 820px; margin: 0 auto; width: 100%;">
         <p style="margin: 0 0 22px; font-weight: 600; font-size: 12px; letter-spacing: var(--track-caps); text-transform: uppercase; color: var(--muted);">Legal</p>
         <h1 style="margin: 0; font-weight: 500; font-size: clamp(36px, 5.4vw, 60px); line-height: 1.05; letter-spacing: var(--track-display);">Privacy Policy</h1>
-        <p style="margin: 18px 0 0; font-size: 15px; line-height: 1.6; color: #5F6B65;">Last updated: September 15, 2026</p>
+        <p style="margin: 18px 0 0; font-size: 15px; line-height: 1.6; color: #5F6B65;">Last updated: December 1, 2026</p>
       </div>
     </section>
 
