@@ -114,6 +114,7 @@ usePageSeo({
               <li>Photos selected from your photo library or captured with your camera when you choose to attach images to facility assets.</li>
               <li>Equipment nameplate images submitted for extraction, so the app can identify and prefill equipment fields.</li>
               <li>Free-form text, prompts, confirmations, and responses submitted through the AI assistant or asset workflows.</li>
+              <li>Voice recordings you choose to make with the microphone in the AI assistant's message box. A recording is sent to an AI transcription provider only to turn it into text, which is placed in your message so you can review it before sending. Edviro does not keep the recording after it is transcribed; the text becomes part of the conversation only if you send it.</li>
             </ul>
 
             <h3>Usage, Diagnostics, and Security Information</h3>
@@ -131,6 +132,7 @@ usePageSeo({
               <li><strong>Contact Info:</strong> name and email address for account access, support, and administration.</li>
               <li><strong>Identifiers:</strong> user ID, account ID, organization ID, site ID, and authentication/session identifiers.</li>
               <li><strong>User Content:</strong> facility notes, AI chat messages, asset records, photos, and nameplate images that users choose to submit.</li>
+              <li><strong>Audio Data:</strong> voice recordings that users choose to make for transcription in the AI assistant, used only to produce the text of a message.</li>
               <li><strong>Usage Data:</strong> app interactions, preferences, selected views, and feature usage needed to provide app functionality and improve the product.</li>
               <li><strong>Diagnostics:</strong> crash, error, performance, request, and security logs used to maintain reliability and security.</li>
               <li><strong>Other Data:</strong> utility, billing, energy, site, facility, asset, emissions, and sustainability data associated with an organization or facility account.</li>
@@ -150,7 +152,7 @@ usePageSeo({
               <li>To authenticate users and provide access to the correct organization, site, facility, and asset information.</li>
               <li>To deliver energy analytics, utility billing insights, emissions calculations, sustainability goals, anomaly tracking, savings reports, and facility management tools.</li>
               <li>To store and display asset photos, process nameplate images, and prefill equipment information when requested.</li>
-              <li>To operate AI-assisted chat, research, and recommendation features that support facility and energy workflows.</li>
+              <li>To operate AI-assisted chat, research, and recommendation features that support facility and energy workflows, including transcribing voice recordings into text when you use the microphone.</li>
               <li>To personalize the in-app experience, including saved filters, selected sites, selected date ranges, and app preferences.</li>
               <li>To provide customer support, investigate issues, prevent misuse, protect accounts, and maintain service reliability and security.</li>
               <li>To comply with applicable legal, contractual, customer, utility, and regulatory obligations.</li>
@@ -158,9 +160,12 @@ usePageSeo({
           </section>
 
           <section>
-            <h2>5. Camera, Photos, and Device Permissions</h2>
+            <h2>5. Camera, Photos, Microphone, and Device Permissions</h2>
             <p>
               The app may ask for camera or photo library access so you can photograph, select, upload, and manage facility asset images. You control these permissions through your device settings. If you deny access, features that rely on camera or photo uploads may not work.
+            </p>
+            <p>
+              The app may ask for microphone access so you can dictate a message to the AI assistant. The app uses the microphone only while you are recording a message. You can deny or turn off microphone access in your device settings; typing still works without it.
             </p>
             <p>
               We do not collect precise GPS location through the mobile app. Facility map positions are user-entered or system-managed coordinates within a site map and are used only for facility operations.
@@ -172,7 +177,7 @@ usePageSeo({
             <p>We share information only as needed to provide, secure, and improve the Edviro app:</p>
             <ul>
               <li>With the organization or administrator responsible for the account.</li>
-              <li>With service providers that host, store, process, or secure app data, including Supabase for authentication, database, and storage services, and Cloudflare or AI infrastructure providers for app and AI assistant functionality.</li>
+              <li>With service providers that host, store, process, or secure app data, including Supabase for authentication, database, and storage services, and Cloudflare or AI infrastructure providers for app and AI assistant functionality, including speech-to-text transcription of voice recordings.</li>
               <li>With utility, facilities, or integration partners when authorized by the account-holding organization or required to deliver requested energy services.</li>
               <li>With legal, regulatory, or governmental authorities when required by law or to protect rights, safety, and security.</li>
             </ul>
@@ -211,7 +216,7 @@ usePageSeo({
               California residents may have additional rights under the California Consumer Privacy Act, including the right to know, delete, correct, and opt out of certain sharing. We do not sell personal information collected through the mobile app or use that information for cross-context behavioral advertising.
             </p>
             <p>
-              You can also manage camera and photo permissions in your device settings and sign out of the app from the account settings screen.
+              You can also manage camera, photo, and microphone permissions in your device settings and sign out of the app from the account settings screen.
             </p>
           </section>
 
