@@ -2,7 +2,7 @@
 
 The Edviro marketing site (Vue 3 + Vite, prerendered with vite-ssg, deployed on Netlify at `edviro.com`).
 
-Positioning: Edviro is an **AI-powered facilities operations platform** (technical category: AI-native operations and maintenance platform). The shared surfaces — homepage, default metadata, nav, footer, schema, `public/llms.txt` — are industry-neutral and name the industries explicitly (data centers, education, commercial real estate, healthcare, construction). Education is where the proof comes from today, so it appears as labeled education proof below the neutral product story rather than as the category definition. Energy management is a major entry point, not the product boundary; the school energy/O&M/work-order/CMMS/asset pages keep their school-specific titles, canonicals, and structured data. Canonical copy lives in `src/seo/site.ts` and the "What is Edviro?" Notion page.
+Positioning: Edviro is **your AI facilities crew**. The category, homepage headline, page title and opening sentence come from the decision [Position Edviro as an AI facilities crew](https://github.com/Edviro-YC/edviro-specs/blob/main/context-v/decisions/Position-Edviro-As-An-AI-Facilities-Crew.md) in edviro-specs, and `scripts/check-seo.mjs` pins the title and opening sentence. To change any of them, change that decision first (a PR in edviro-specs), then the site and the check together. On shared surfaces, never describe Edviro as facilities management software, a facilities operations platform or an AI coworker; those search terms live only on their dedicated pages. The shared surfaces — homepage, default metadata, nav, footer, schema, `public/llms.txt` — are industry-neutral and name the industries explicitly (data centers, education, commercial real estate, healthcare, construction). Education is where the proof comes from today, so it appears as labeled education proof below the neutral product story rather than as the category definition. Energy management is a major entry point, not the product boundary; the school energy/O&M/work-order/CMMS/asset pages keep their school-specific titles, canonicals, and structured data. Canonical copy lives in `src/seo/site.ts` and the "What is Edviro?" Notion page.
 
 Site structure (2026-11 redesign): the homepage is `src/pages/HomePage.vue`. Every other redesigned page is plain data in `src/content/*.ts`, rendered by `src/pages/ContentPage.vue`; routes are generated from that list in `src/router/index.ts`, and nav and footer links live in `src/content/nav.ts`. The redesign's styles are in `src/assets/site.css`, scoped under `.nd` so they cannot reach the pages that still use the component styles in `src/assets/main.css` (the three school-specific pages, the demo redirect and confirmation, and the privacy policy). Paths that existed before the redesign are unchanged and keep their search titles and descriptions (`ESTABLISHED_SEO` in `src/content/index.ts`).
 
@@ -10,7 +10,7 @@ Published figures and logos: the homepage and content pages state savings, site 
 
 ## The Edviro ecosystem
 
-Edviro is an AI-powered facilities operations platform for K-12 school districts — energy monitoring, diagnostics, work orders, assets, and capital planning in one place. Six repos, one shared data plane:
+Edviro is an AI facilities crew for K-12 school districts — energy monitoring, diagnostics, work orders, assets, and capital planning in one place. Six repos, one shared data plane:
 
 | Repo | What it is |
 |------|-----------|
