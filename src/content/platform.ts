@@ -171,7 +171,7 @@ const pages: ContentPage[] = [
     hero: {
       crumbs: [PLATFORM],
       label: 'Building intelligence',
-      title: 'Fault detection that names the likely cause',
+      title: 'AI engineers that find the root cause of faults',
       lede: 'Edviro learns a baseline for each site from its meters, BMS points, bills and weather. When something drifts from that baseline, Edviro flags it and names the likely cause, with the evidence. A person reviews the fix before anything is dispatched.',
       secondary: ['See an example', '#example'],
     },
@@ -195,7 +195,7 @@ const pages: ContentPage[] = [
             text: 'For example: “Runtime from 11 pm to 6 am on four nights, setpoint held at 68°F, no calendar event on site.”',
           },
           {
-            title: 'No alarms, just fixes',
+            title: 'Fixes, not alarms',
             text: 'Edviro has no alarms tab. Related alarms are grouped under the fault that caused them, and your team gets one fix to review.',
           },
           {

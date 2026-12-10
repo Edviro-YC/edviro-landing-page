@@ -22,7 +22,7 @@ export const DEFAULT_DESCRIPTION =
 
 export const DEFAULT_OG_IMAGE = '/edviro-autopilot-2026.png'
 export const DEFAULT_OG_IMAGE_ALT =
-  'Edviro: Infrastructure that runs itself. Put your facility on autopilot. Software that catches building problems, drafts work orders for your team to approve, and verifies the fix.'
+  'Edviro: Put your facilities on autopilot. Your AI facilities crew works around the clock, catching building problems, drafting the fix for a person to approve and verifying the result.'
 export const LOGO_PATH = '/logo-icon.png'
 
 export const CONTACT_EMAIL = 'founders@edviroenergy.com'

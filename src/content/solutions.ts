@@ -690,7 +690,7 @@ const pages: ContentPage[] = [
       },
       {
         type: 'cards',
-        title: 'Uptime comes first',
+        title: 'How uptime is protected',
         intro:
           'A change only goes on the plan if the model shows the site staying inside your own limits.',
         cards: [
@@ -724,7 +724,7 @@ const pages: ContentPage[] = [
           },
           {
             tag: 'Alarm diagnosis',
-            title: 'No alarms, just fixes',
+            title: 'Fixes, not alarms',
             text: 'Day to day, Edviro ties related alarms together and names the likely cause, with the evidence attached. Operators get a short list of what to fix, and nothing goes out until someone approves it.',
             link: ['Alarm diagnosis', '/solutions/data-centers/alarm-diagnosis'],
           },

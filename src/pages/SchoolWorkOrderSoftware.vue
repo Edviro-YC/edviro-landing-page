@@ -115,7 +115,7 @@ usePageSeo({
     <section id="why" class="section">
       <div class="shell two-up">
         <div>
-          <h2 class="h2">A work order should end when the problem does—not when someone shows up.</h2>
+          <h2 class="h2">A work order closes when the problem is gone</h2>
           <p class="lede">Most maintenance work order software for schools is a ticket queue: requests come in, get assigned, get closed. Nobody checks whether the gym is still cold on Monday. Edviro reads the same building and energy data that revealed the problem, so it can confirm the fix—and reopen the work with evidence when it did not hold.</p>
           <ul class="points">
             <li><strong>Requests and detections in one queue.</strong> A teacher's "too hot" request and a detected stuck damper are usually the same problem.</li>
@@ -146,7 +146,7 @@ usePageSeo({
         <div class="two-up head">
           <div>
             <p class="eyebrow">The work-order lifecycle</p>
-            <h2 class="h2">Seven steps, one record.</h2>
+            <h2 class="h2">The seven steps of a work order</h2>
           </div>
           <p class="lede">Review is a step, not a setting: nothing is dispatched until the director, or someone they name, says so.</p>
         </div>

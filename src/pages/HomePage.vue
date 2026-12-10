@@ -100,7 +100,7 @@ const pillars = [
     bg: bgLight,
     tab: 'Find waste',
     label: 'Building intelligence',
-    title: 'See where energy is lost, and why.',
+    title: 'AI engineers that find the root cause of faults',
     text: 'Edviro learns a baseline for every building and watches utility data, BMS points and asset logs around the clock.',
     points: [
       'Anomalies flagged against each building’s own baseline',
@@ -113,7 +113,7 @@ const pillars = [
     bg: bgLight,
     tab: 'Review work orders',
     label: 'Work orders',
-    title: 'Turn signals into orders a person approves.',
+    title: 'Work orders a person approves before dispatch',
     text: 'Alarms, texts and custodian requests become drafted work orders. A named person reviews each one before a technician is sent.',
     points: [
       'Drafted with the site, room and asset attached',
@@ -126,7 +126,7 @@ const pillars = [
     bg: bgPanel,
     tab: 'Verify every fix',
     label: 'Measurement and verification',
-    title: 'Prove each fix in your building data.',
+    title: 'Each fix automatically checked against building outcomes',
     text: 'Every closed order is checked against measured data before it counts as a saving.',
     points: [
       'Before and after on the affected equipment',
@@ -139,7 +139,7 @@ const pillars = [
     bg: bgPanel,
     tab: 'Plan capital',
     label: 'Capital planning',
-    title: 'Turn asset health into a capital plan.',
+    title: 'A capital plan built from asset health',
     text: 'Edviro tracks the condition and cost history of every asset, so replacement decisions rest on data.',
     points: [
       'Asset health across every site',
@@ -469,12 +469,12 @@ onBeforeUnmount(() => {
     <div class="hero intro">
       <div class="wrap">
         <h1>
-          <span class="hl">Find building problems.</span>
-          <span class="hl accent">Verify the fix.</span>
+          <span class="hl">Put your facilities <span class="accent">on autopilot.</span></span>
         </h1>
         <p class="nd-lede">
-          Edviro is facilities management software that flags issues in your building data, drafts
-          work orders for your team to approve, and checks that the fix held.
+          Edviro is your AI facilities crew. It works alongside your team around the clock,
+          catching alarms, waste and custodian requests, drafting the fix for a person to approve
+          and verifying the result.
         </p>
         <p class="hero-proof"><strong>{{ BUILDINGS_ON_EDVIRO }} buildings</strong> on Edviro</p>
         <div class="actions">
@@ -657,7 +657,7 @@ onBeforeUnmount(() => {
         <div class="split-head">
           <div>
             <div class="label">The platform</div>
-            <h2>No alarms, <span>just fixes.</span></h2>
+            <h2>Fixes, <span>not alarms.</span></h2>
           </div>
           <p>There is no alarms tab in Edviro. This is what your team gets in its place.</p>
         </div>
@@ -856,8 +856,8 @@ onBeforeUnmount(() => {
 
     <section id="buildings">
       <div class="wrap">
-        <div class="label">Built for every building</div>
-        <h2>One loop, <span>for any building.</span></h2>
+        <div class="label">Who it’s for</div>
+        <h2>One platform, <span>for any building.</span></h2>
         <div class="bcards">
           <div v-for="(building, index) in buildings" :key="building.name" v-reveal="index * 70">
             <SiteLink class="bcard" :href="building.href">
@@ -962,7 +962,7 @@ onBeforeUnmount(() => {
           <div id="modules" v-reveal class="modules">
             <div>
               <span class="free">Free with your AI Crew subscription</span>
-              <h3>Keep what works. Consolidate what doesn’t.</h3>
+              <h3>Add the modules you’re missing</h3>
               <p>
                 The AI Crew is the core of Edviro, and it works alongside whatever you already run.
                 If you are missing a piece, add any of these modules at no extra cost.
@@ -989,7 +989,7 @@ onBeforeUnmount(() => {
       <div class="wrap faq">
         <div>
           <div class="label">FAQ</div>
-          <h2>Questions from <span>operations teams.</span></h2>
+          <h2>Common <span>questions.</span></h2>
           <SiteLink class="more" href="/faq">View all FAQs →</SiteLink>
         </div>
         <div>

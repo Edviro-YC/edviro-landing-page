@@ -27,7 +27,7 @@ try {
     header img { width: 205px; height: 50px; }
     header span { font-size: 18px; font-weight: 500; background: #fff; border-radius: 999px; padding: 11px 20px;
       box-shadow: 0 6px 20px rgba(14,58,47,.08); }
-    h1 { margin: 74px 0 26px -4px; font-size: 71px; line-height: 1.06; letter-spacing: -3.2px; font-weight: 500; white-space: nowrap; }
+    h1 { margin: 62px 0 24px -5px; font-size: 90px; line-height: 1.04; letter-spacing: -4.2px; font-weight: 500; white-space: nowrap; }
     h1 span { display: block; color: #3E6D41; }
     p { margin: 0; max-width: 820px; font-size: 25px; line-height: 1.5; color: #4A635B; letter-spacing: -.4px; }
     footer { position: absolute; left: 72px; right: 72px; bottom: 44px; display: flex; align-items: center; justify-content: space-between; }
@@ -36,8 +36,8 @@ try {
     footer b { display: flex; width: 26px; height: 26px; align-items: center; justify-content: center; border-radius: 3px; background: #F26522; color: white; font-size: 18px; font-weight: 400; }
   </style></head><body>
     <header><img src="${logo}" alt="Edviro"><span>Your AI facilities crew</span></header>
-    <h1>Infrastructure that runs itself.<span>Put your facility on autopilot.</span></h1>
-    <p>Facilities management software that catches building problems, drafts work orders for your team to approve, and verifies the fix.</p>
+    <h1>Put your facilities<span>on autopilot.</span></h1>
+    <p>Your AI facilities crew works around the clock, catching building problems, drafting the fix for a person to approve and verifying the result.</p>
     <footer><strong>edviro.com</strong><div><b>Y</b>Backed by Y Combinator</div></footer>
   </body></html>`)
   await page.evaluate(async () => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode())) })

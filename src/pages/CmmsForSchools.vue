@@ -114,7 +114,7 @@ usePageSeo({
       note="Use Edviro as your work-order and asset system, or connect the one you already have."
       :secondary="{ label: 'See the comparison', to: `${CMMS_PATH}#comparison` }"
     >
-      A CMMS for schools you can adopt—<span class="accent">or connect to the one you have</span>
+      A CMMS for schools you can adopt <span class="accent">or connect to the one you have</span>
       <template #visual>
         <UiWorkQueue
           title="Work orders · Lincoln Middle"
@@ -130,7 +130,7 @@ usePageSeo({
         <div class="two-up head">
           <div>
             <p class="eyebrow">Replace or connect</p>
-            <h2 class="h2">Two ways to run it. Same outcome.</h2>
+            <h2 class="h2">Two ways to run Edviro</h2>
           </div>
           <p class="lede">Replace a system your team has stopped updating, or keep one they like. Neither decision is required to get value from monitoring, diagnostics, and verification.</p>
         </div>
@@ -145,7 +145,7 @@ usePageSeo({
         <div class="two-up">
           <div>
             <p class="eyebrow">Comparison</p>
-            <h2 class="h2">A traditional CMMS versus Edviro.</h2>
+            <h2 class="h2">A traditional CMMS compared with Edviro</h2>
             <p class="lede">Both keep the record. Only one checks the building after the ticket closes.</p>
             <p class="aside">Categories of capability, not a specific vendor; conventional products vary.</p>
           </div>
@@ -173,7 +173,7 @@ usePageSeo({
         <div class="two-up head">
           <div>
             <p class="eyebrow">Migration</p>
-            <h2 class="h2">Switching without losing the record.</h2>
+            <h2 class="h2">Switching without losing the record</h2>
           </div>
           <p class="lede">If you replace, the history comes with you: which assets exist, what has been done to them, and what is still open.</p>
         </div>
@@ -184,7 +184,7 @@ usePageSeo({
     <!-- BEYOND THE CMMS -->
     <section class="section is-dark">
       <div class="shell">
-        <h2 class="h2 dark-h2">A CMMS is where Edviro keeps the record. It is not where Edviro stops.</h2>
+        <h2 class="h2 dark-h2">What Edviro does beyond the CMMS</h2>
         <p class="lede">The same record feeds energy diagnostics, asset lifecycle decisions, and the capital plan, so daily work becomes evidence for the budget conversation.</p>
         <div class="links">
           <RouterLink :to="WORK_ORDERS_PATH" class="text-link">School work-order software →</RouterLink>

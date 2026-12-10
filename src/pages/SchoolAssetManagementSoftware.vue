@@ -120,7 +120,7 @@ usePageSeo({
       <div class="shell two-up">
         <div>
           <p class="eyebrow">Why the record matters</p>
-          <h2 class="h2">The equipment history a district actually has is in someone's head.</h2>
+          <h2 class="h2">Equipment history usually lives in someone's head</h2>
           <p class="lede">A condition assessment from years ago, a spreadsheet nobody trusts, and a lead technician who remembers which unit fails every August. Edviro builds the record as a by-product of doing the work, so the district owns it.</p>
           <ul class="points">
             <li><strong>History builds itself.</strong> Completing work is what writes the service record.</li>
@@ -147,7 +147,7 @@ usePageSeo({
         <div class="two-up head">
           <div>
             <p class="eyebrow">What is on the record</p>
-            <h2 class="h2">Registry, hierarchy, documents, history, inspections, lifecycle.</h2>
+            <h2 class="h2">What each asset record holds</h2>
           </div>
           <p class="lede">One record per asset, readable by the technician in the mechanical room and the planner reviewing replacements.</p>
         </div>
@@ -187,7 +187,7 @@ usePageSeo({
       <div class="shell two-up">
         <div>
           <p class="eyebrow">From one asset to the capital plan</p>
-          <h2 class="h2">The third failure is already evidence.</h2>
+          <h2 class="h2">How repeat failures feed the capital plan</h2>
           <p class="lede">When the same rooftop unit needs a belt for the third time in a year, Edviro has the dates, the costs, the notes, and the runtime data that preceded each one. It flags the unit for review, models repair against replacement, and carries the winner into a funded project.</p>
           <RouterLink :to="CAPITAL_PLANNING_PATH" class="text-link inline-link">How capital planning uses the record →</RouterLink>
         </div>
@@ -198,7 +198,7 @@ usePageSeo({
     <!-- CONNECTIONS -->
     <section class="section is-dark">
       <div class="shell">
-        <h2 class="h2 dark-h2">Asset records make the rest of the platform smarter.</h2>
+        <h2 class="h2 dark-h2">How asset records are used across Edviro</h2>
         <p class="lede">Diagnostics read the history to explain a fault, work orders carry it to the technician, preventive maintenance is prioritized by it, and the capital plan is built on it. Use Edviro's registry, or connect the asset data in your existing CMMS.</p>
         <div class="links">
           <RouterLink :to="WORK_ORDERS_PATH" class="text-link">School work-order software →</RouterLink>
