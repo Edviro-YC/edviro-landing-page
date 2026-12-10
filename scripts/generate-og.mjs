@@ -45,23 +45,27 @@ try {
   // Keep existing external embeds working while metadata gets a fresh image URL.
   await copyFile('public/edviro-autopilot-2026.png', 'public/og-image.png')
 
+  // `background: null` leaves the icon transparent. Browser-tab icons are
+  // transparent; home-screen and app icons keep a white tile, because iOS and
+  // Android fill transparency themselves (iOS with black).
   const iconSvg = (fraction, background = '#fff') => {
     const height = 100 * fraction
     const width = height * 73 / 100
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100"><rect width="100" height="100" fill="${background}"/>${mark.replace('<svg ', `<svg x="${(100-width)/2}" y="${(100-height)/2}" width="${width}" height="${height}" `)}</svg>`
+    const tile = background ? `<rect width="100" height="100" fill="${background}"/>` : ''
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100">${tile}${mark.replace('<svg ', `<svg x="${(100-width)/2}" y="${(100-height)/2}" width="${width}" height="${height}" `)}</svg>`
   }
-  const favicon = iconSvg(.88)
+  const favicon = iconSvg(.96, null)
   await writeFile('public/favicon.svg', favicon)
   const pngs = new Map()
-  for (const [name, size, fraction] of [
-    ['favicon-16x16.png', 16, .88], ['favicon-32x32.png', 32, .88],
+  for (const [name, size, fraction, background] of [
+    ['favicon-16x16.png', 16, .96, null], ['favicon-32x32.png', 32, .96, null],
     ['apple-touch-icon.png', 180, .72], ['android-chrome-192x192.png', 192, .72],
     ['android-chrome-512x512.png', 512, .72], ['android-chrome-maskable-512x512.png', 512, .62],
     ['logo-icon.png', 512, .88],
   ]) {
     await page.setViewportSize({ width: size, height: size })
-    await page.setContent(`<style>html,body{margin:0;width:100%;height:100%;}body>svg{display:block;width:100%;height:100%;}</style>${iconSvg(fraction)}`)
-    const png = await page.screenshot({ path: `public/${name}` })
+    await page.setContent(`<style>html,body{margin:0;width:100%;height:100%;}body>svg{display:block;width:100%;height:100%;}</style>${iconSvg(fraction, background)}`)
+    const png = await page.screenshot({ path: `public/${name}`, omitBackground: background === null })
     pngs.set(size, pngs.get(size) ?? png)
   }
   // ICO directory with PNG payloads, supported by current browsers/Windows.
