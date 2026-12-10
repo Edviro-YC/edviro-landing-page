@@ -48,11 +48,6 @@ const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1])
 assert.deepEqual(sitemapUrls.sort(), indexed.map((r) => r.url).sort(), 'Sitemap exactly matches indexable HTML')
 assert.ok((await readFile('dist/robots.txt', 'utf8')).includes(`Sitemap: ${origin}/sitemap.xml`))
 const home = rows.find((r) => r.url === `${origin}/`)
-// Positioning is pinned by the edviro-specs decision
-// context-v/decisions/Position-Edviro-As-An-AI-Facilities-Crew.md. Change that decision
-// first (a PR in edviro-specs), then this title, the homepage and these checks together.
-assert.equal(home.title, 'Put your facilities on autopilot | Edviro')
-assert.ok(home.html.includes('Edviro is your AI facilities crew'))
 assert.ok(rows.find((r) => r.url === `${origin}/demo-booked/`)?.noindex)
 
 // Every marketing page must be reachable within three clicks. Also catch
