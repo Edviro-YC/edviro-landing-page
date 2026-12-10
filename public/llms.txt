@@ -60,7 +60,7 @@ Modern BMS integrations, legacy controls, utility portals (including PG&E Green 
 ## Key pages
 
 - [Home](https://edviro.com/): The full Edviro platform — energy monitoring, diagnostics, work orders, assets, and capital planning.
-- [Facilities operations platform](https://edviro.com/facilities-operations/): Industry-neutral platform overview — the operating loop, the four capability records, diagnostics, and the systems Edviro connects to.
+- [How Edviro works](https://edviro.com/facilities-operations/): Industry-neutral platform overview — the operating loop, the four capability records, diagnostics, and the systems Edviro connects to.
 - [Work orders](https://edviro.com/work-orders/): Intake, triage, a named human approver before dispatch, mobile field updates, closure with cost, and verification in building data — for any facility type.
 - [Asset management](https://edviro.com/asset-management/): Organization → site → building → system → asset registry, nameplate and documents, service history, scheduled inspections, and repair-or-replace outlook.
 - [Energy management software for schools](https://edviro.com/solutions/schools/): The school page — continuous energy audit, anomaly detection, diagnostics, reviewed work orders, assets, inspections, preventive maintenance, mobile field workflows, verified savings, and capital planning for K-12 districts. (The former /solutions/school-facilities-operations/ page is merged here.)

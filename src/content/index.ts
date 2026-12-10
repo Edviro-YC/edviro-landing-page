@@ -65,12 +65,12 @@ const ESTABLISHED_SEO: Record<string, { title: string; description: string }> = 
   '/faq': {
     title: 'Facilities Software FAQ',
     description:
-      'Common questions about Edviro: what an AI-powered facilities operations platform does, how it works with your CMMS and BMS, and how it proves savings.',
+      'Common questions about Edviro: what an AI facilities crew does, how it works with your CMMS and BMS, and how it proves savings.',
   },
   '/about': {
     title: 'About Our Facilities Software Team',
     description:
-      'Edviro started in California school districts and is a Y Combinator-backed team building an AI-powered facilities operations platform.',
+      'Edviro started in California school districts and is a Y Combinator-backed team building an AI facilities crew for the people who run buildings.',
   },
 }
 
