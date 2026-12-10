@@ -84,6 +84,7 @@ Modern BMS integrations, legacy controls, utility portals (including PG&E Green 
 - [Customer stories](https://edviro.com/results/#customer-stories): What school facilities teams found with Edviro.
 - [M&V methodology](https://edviro.com/results/methodology/): How a baseline is built, how a saving is measured, and when it is counted.
 - [Glossary](https://edviro.com/glossary/): Short definitions of facilities, energy, and data center terms.
+- [Facilities management software vs. an AI facilities crew](https://edviro.com/facilities-management-software/): How an AI facilities crew differs from facilities management software (CMMS), and how Edviro works alongside the one you have or replaces it.
 - [Careers](https://edviro.com/careers/): Open roles.
 - [Contact](https://edviro.com/contact/): How to reach Edviro.
 - [FAQ](https://edviro.com/faq/): Common questions about Edviro, CMMS replacement or integration, and M&V.
