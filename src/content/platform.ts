@@ -49,9 +49,9 @@ const pages: ContentPage[] = [
     sections: [
       {
         type: 'answer',
-        question: 'What is an AI-powered facilities operations platform?',
+        question: 'What is an AI facilities crew?',
         answer:
-          'It’s software that reads building data, work orders and asset records, spots problems, and helps the facilities team get them fixed and confirm the fix worked. Edviro works as an AI facilities crew: it does the watching and the follow-up around the clock, and a named person approves every change before it happens. We work with schools, campuses and data centers.',
+          'It’s software that does the watching and follow-up for a facilities team, around the clock. It reads building data, work orders and asset records, spots problems, works out the likely cause and drafts the fix, then checks afterwards that the fix worked. A named person approves every change before it happens. Edviro is an AI facilities crew for schools, campuses and data centers.',
       },
       {
         type: 'rows',
