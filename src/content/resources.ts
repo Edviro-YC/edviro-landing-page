@@ -339,6 +339,127 @@ const pages: ContentPage[] = [
       },
     ],
   },
+  {
+    path: '/facilities-management-software',
+    title: 'Facilities Management Software vs. an AI Facilities Crew',
+    description:
+      'Facilities management software keeps the records. An AI facilities crew watches your buildings, drafts the fix for approval and checks it worked. See how they fit.',
+    hero: {
+      crumbs: [],
+      label: 'Resources',
+      title: 'Facilities management software vs. an AI facilities crew',
+      lede: 'Facilities management software is where your team records the work. An AI facilities crew does the watching and follow-up before and after it. Most teams keep the software they have and add the crew.',
+    },
+    sections: [
+      {
+        type: 'answer',
+        id: 'difference',
+        question: 'What is the difference?',
+        answer:
+          'Facilities management software, often called a CMMS, is a system of record: work orders, assets, preventive maintenance schedules and service history. It holds what people put into it. An AI facilities crew like Edviro watches building data and incoming requests around the clock, works out the likely cause of a problem, drafts the fix for a person to approve, and afterwards checks the building data to see that the fix held. Edviro sends approved work into your facilities management software, or you can use Edviro’s own work-order and asset modules.',
+      },
+      {
+        type: 'rows',
+        id: 'side-by-side',
+        title: 'Side by side',
+        rows: [
+          [
+            'Where work comes from',
+            'Facilities management software: someone notices a problem and enters a request. AI facilities crew: it also reads BMS alarms, meters, bills and requests, and drafts the work itself, with the likely cause attached.',
+          ],
+          [
+            'Alarms and building data',
+            'Facilities management software: built around records and schedules, while alarms and meter data usually live in other systems. AI facilities crew: triages every alarm, request and meter change, so your team sees drafted fixes instead of an alarm list.',
+          ],
+          [
+            'Who decides',
+            'Both: your team. Edviro drafts the work order and gathers the evidence, and a named person approves it before anyone is dispatched.',
+          ],
+          [
+            'After the work is closed',
+            'Facilities management software: the record shows the work order closed. AI facilities crew: checks the building data afterwards to confirm the problem stopped, and flags it if it didn’t.',
+          ],
+          [
+            'The record',
+            'Facilities management software: the system of record for work orders, assets and preventive maintenance. AI facilities crew: writes into that record, or uses Edviro’s work-order and asset modules if you don’t have one.',
+          ],
+        ],
+      },
+      {
+        type: 'panels',
+        id: 'keep-or-replace',
+        title: 'Keep your facilities management software, or use ours',
+        panels: [
+          {
+            tag: 'Keep it',
+            title: 'Edviro works alongside your CMMS',
+            text: 'Edviro sends approved fixes into the facilities management software you already run and checks the outcome. It connects to SchoolDude, FMX, AssetWorks and other major CMMS platforms.',
+            link: ['See integrations', '/integrations'],
+          },
+          {
+            tag: 'Use ours',
+            title: 'Add Edviro’s modules',
+            text: 'If you don’t have a work-order or asset system, add ours. Asset logging is free with the AI Crew subscription, and work orders is a paid module.',
+            link: ['See all modules', '/modules'],
+          },
+        ],
+      },
+      {
+        type: 'prose',
+        id: 'example',
+        title: 'What the crew adds, in one example',
+        blocks: [
+          'At one school the gas meter read 76 therms in a day against 16.7 expected. No one had entered a request, so there was nothing in the work-order queue. Edviro flagged the change, named a hot-water valve stuck open as the likely cause and drafted the fix for the team to approve.',
+          'Noticing the problem, working out the cause and checking afterwards that it stopped is the part facilities management software leaves to people. That is the work an AI facilities crew takes on.',
+        ],
+      },
+      {
+        type: 'faq',
+        id: 'questions',
+        title: 'Questions',
+        items: [
+          [
+            'Is Edviro facilities management software?',
+            'It’s an AI facilities crew. Facilities management software holds your work orders and asset records. Edviro watches your buildings, drafts the fix for a person to approve and checks that it worked. Keep the facilities management software you have and Edviro writes to it, or use Edviro’s work-order module.',
+          ],
+          [
+            'Do we have to replace our facilities management software?',
+            'No. If you already have a CMMS, keep it: Edviro sends approved fixes into it and checks the outcome. If you don’t have a work-order or asset system, you can add ours.',
+          ],
+          [
+            'What is an AI facilities crew?',
+            'Software that does the watching and follow-up for a facilities team. It reviews building data, alarms and requests around the clock, works out the likely cause, drafts the fix for a person to approve and checks afterwards that it worked. It doesn’t replace your staff or technicians, and a named person approves every change before it happens.',
+          ],
+        ],
+      },
+      {
+        type: 'cards',
+        title: 'Related pages',
+        cards: [
+          {
+            title: 'How Edviro works',
+            text: 'What the platform does, with an example from one building.',
+            href: '/facilities-operations',
+          },
+          {
+            title: 'Work orders',
+            text: 'Requests and detected problems become reviewed work orders.',
+            href: '/work-orders',
+          },
+          {
+            title: 'CMMS for schools',
+            text: 'Replace or integrate, for school districts.',
+            href: '/cmms-for-schools',
+          },
+          {
+            title: 'FAQ',
+            text: 'Questions about the product, setup and verification.',
+            href: '/faq',
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 export default pages

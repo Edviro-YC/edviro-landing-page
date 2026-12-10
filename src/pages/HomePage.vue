@@ -290,6 +290,11 @@ const modules = [
 
 const faqs = [
   {
+    question: 'Is Edviro facilities management software?',
+    answer:
+      'It’s an AI facilities crew. Facilities management software holds your work orders and asset records. Edviro watches your buildings, drafts the fix for a person to approve and checks that it worked. Keep the facilities management software you have and Edviro writes to it, or use Edviro’s work-order module.',
+  },
+  {
     question: 'What does Edviro connect to?',
     answer:
       'Building management systems, utility meters and bills, and asset and maintenance logs. It is vendor-agnostic, so nothing needs replacing.',

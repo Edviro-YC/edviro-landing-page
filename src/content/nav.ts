@@ -85,6 +85,7 @@ export const NAV: NavItem[] = [
         links: [
           ['FAQ', '/faq'],
           ['Glossary', '/glossary'],
+          ['FM software vs. an AI crew', '/facilities-management-software'],
         ],
       },
     ],
@@ -158,6 +159,7 @@ export const FOOTER: { title: string; links: LinkPair[] }[] = [
       ['What’s new', WHATS_NEW_URL],
       ['FAQ', '/faq'],
       ['Glossary', '/glossary'],
+      ['FM software vs. an AI crew', '/facilities-management-software'],
     ],
   },
   {
