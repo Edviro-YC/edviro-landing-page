@@ -1,6 +1,6 @@
 # Edviro
 
-> Edviro is an AI-powered facilities operations platform — an AI-native operations and maintenance (O&M) system. Edviro connects building signals, work orders, assets, schedules, field teams, projects, and budgets so facilities teams can detect problems, coordinate the response, and verify that the work succeeded. Use Edviro as your work-order and asset system, or connect the systems you already have. Backed by Y Combinator.
+> Edviro is your AI facilities crew. It works alongside your team around the clock, catching alarms, waste and custodian requests, drafting the fix for a person to approve and verifying the result. Edviro connects building signals, work orders, assets, schedules, field teams, projects, and budgets so facilities teams can detect problems, coordinate the response, and verify that the work succeeded. Use Edviro as your work-order and asset system, or connect the systems you already have. Backed by Y Combinator.
 
 Brand promise: Find the problem. Coordinate the fix. Verify the result.
 Solutions: Monitor energy. Diagnose issues. Manage work. Plan capital.
