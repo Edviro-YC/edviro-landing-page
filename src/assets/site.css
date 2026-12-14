@@ -1460,6 +1460,22 @@
   margin-bottom: 16px;
 }
 
+.nd .tile-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nd .tile-linkedin {
+  display: inline-flex;
+  color: #0a66c2;
+  line-height: 0;
+}
+
+.nd .tile-linkedin:hover {
+  opacity: 0.8;
+}
+
 .nd .tile small {
   display: block;
   font-size: 13px;

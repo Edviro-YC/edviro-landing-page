@@ -62,12 +62,14 @@ const pages: ContentPage[] = [
             tag: 'Founder and CEO',
             title: 'Hursh Shah',
             photo: hurshPhoto,
+            linkedin: 'https://www.linkedin.com/in/hursh-shah/',
             text: 'Hursh started Edviro working alongside school facilities teams. Before that he co-authored a NeurIPS 2024 workshop paper on quantum vision transformers for MRI analysis, and at 16 he co-founded an AR aircraft-inspection startup, where he led AI and edge computing.',
           },
           {
             tag: 'Co-founder and CTO',
             title: 'Tanuj Siripurapu',
             photo: tanujPhoto,
+            linkedin: 'https://www.linkedin.com/in/tanuj-siripurapu-747b58217/',
             text: 'Tanuj has been programming since he was nine. At RTX he worked on low-latency neural-network inference on FPGA hardware for RF signal classification. He leads Edviro’s integrations and deployment engineering.',
           },
           {
@@ -132,12 +134,6 @@ const pages: ContentPage[] = [
             title: 'Member of Technical Staff',
             text: 'Model electrical, thermal and energy systems from sparse, noisy data, and build the agents that act on them. You’d help lead our first data center deployments.',
             href: 'https://www.ycombinator.com/companies/edviro/jobs/PlLCBWC-member-of-technical-staff',
-          },
-          {
-            tag: 'San Francisco or remote (US) · Full-time',
-            title: 'Founding GTM',
-            text: 'Find the right operators and buyers, run outreach and events, and move pilots to signed contracts alongside the founders.',
-            href: 'https://www.ycombinator.com/companies/edviro/jobs/xuWBSdL-founding-gtm',
           },
           {
             title: 'All roles on Y Combinator',
