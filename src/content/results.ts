@@ -113,6 +113,9 @@ const pages: ContentPage[] = [
       {
         type: 'screen',
         title: 'Sample savings report',
+        intro:
+          'An example from a district LED retrofit: the first 45 days of school, Aug 11 to Sep 24, 2026, compared with the same weeks of 2025 across 18 electric meters.',
+        link: ['Download the example report (PDF)', 'https://edviro.com/reports/edviro-example-mv-report-led-retrofit-2026.pdf'],
         screen: {
           crumb: 'Reports',
           heading: 'Savings report · FY26 Q3',

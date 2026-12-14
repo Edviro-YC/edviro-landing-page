@@ -120,7 +120,11 @@ usePageSeo({
 
       <!-- An example screen sits beside its heading; other sections stack. -->
       <div v-else :class="['wrap', { 'screen-split': section.type === 'screen' }]">
-        <SectionHead :label="section.label" :title="section.title" :intro="section.intro" />
+        <div v-if="section.type === 'screen' && section.link">
+          <SectionHead :label="section.label" :title="section.title" :intro="section.intro" />
+          <SiteLink class="more" :href="section.link[1]">{{ section.link[0] }} →</SiteLink>
+        </div>
+        <SectionHead v-else :label="section.label" :title="section.title" :intro="section.intro" />
 
         <div
           v-if="section.type === 'stats'"

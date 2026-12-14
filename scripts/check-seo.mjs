@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { glob, readFile, access } from 'node:fs/promises'
 import { join } from 'node:path'
@@ -62,6 +63,8 @@ for (const row of rows) {
     if (target.origin !== origin) continue
     const path = target.pathname.replace(/\/$/, '') || '/'
     if (redirectedPaths.has(path)) continue
+    // Static files such as PDFs in public/ are served as they are.
+    if (/\.[a-z0-9]+$/i.test(path) && existsSync(`dist${path}`)) continue
     // Astro owns the /blog namespace, served through Netlify's origin rewrite.
     if (path.startsWith('/blog/')) {
       assert.ok(redirects.includes('/blog/*  https://edviro-blog.netlify.app/blog/:splat  200'))

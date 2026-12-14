@@ -35,7 +35,7 @@ export type Section =
     })
   | (SectionBase & { type: 'chips'; items: string[]; note?: string })
   | (SectionBase & { type: 'rows'; rows: [term: string, text: string][] })
-  | (SectionBase & { type: 'screen'; screen: FixScreen })
+  | (SectionBase & { type: 'screen'; screen: FixScreen; link?: LinkPair })
   | (SectionBase & {
       type: 'prose'
       blocks: (string | { h: string } | { list: string[] })[]
