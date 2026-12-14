@@ -10,6 +10,7 @@ const STATUS: Record<FixStatus, { label: string; className: string }> = {
   progress: { label: 'In progress', className: 'pill progress' },
   dispatched: { label: 'Dispatched', className: 'pill dispatched' },
   verified: { label: 'Verified', className: 'pill verified' },
+  measured: { label: 'Measured', className: 'pill verified' },
 }
 </script>
 

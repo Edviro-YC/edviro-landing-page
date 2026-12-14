@@ -3,7 +3,7 @@ export type Crumb = [label: string, path: string]
 /** Link text and destination (a site path, `#anchor`, `mailto:` or full URL). */
 export type LinkPair = [label: string, href: string]
 
-export type FixStatus = 'review' | 'progress' | 'dispatched' | 'verified'
+export type FixStatus = 'review' | 'progress' | 'dispatched' | 'verified' | 'measured'
 
 export interface FixScreen {
   crumb: string
