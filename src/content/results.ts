@@ -156,6 +156,15 @@ const pages: ContentPage[] = [
             href: '/solutions/data-centers',
           },
           {
+            title: 'Manufacturing',
+            text: 'Maintenance and schedule fixes are measured against the plant’s own metered baseline, so you can see what each one saved in energy cost.',
+          },
+          {
+            title: 'Healthcare',
+            text: 'Schedule fixes in clinics, offices and other support spaces are checked against the baseline. In one example, an AHU schedule fix cuts kWh by 16% over 60 days.',
+            href: '/solutions/healthcare',
+          },
+          {
             title: 'Construction',
             text: 'The baseline is fit during fit-out, so the owner and lender have a measured reference from handover. We have piloted this with a construction company.',
             href: '/solutions/construction',

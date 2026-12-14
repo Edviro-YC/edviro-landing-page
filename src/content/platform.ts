@@ -117,7 +117,7 @@ const pages: ContentPage[] = [
           {
             tag: 'Manufacturing',
             title: 'Plants and production sites',
-            text: 'Plants run on shifts, and a lot of waste happens when the line is down. Edviro reads the meters and BMS you already have and flags air handlers and exhaust fans still running through a weekend shutdown, with the resolution drafted for your maintenance team to approve.',
+            text: 'In a plant, a failing compressor means downtime and wasted energy. Edviro reads the meters and BMS you already have and catches problems like short cycling early, so your team can schedule maintenance before the line stops and cut energy costs, with the resolution already drafted for approval.',
           },
           {
             tag: 'Healthcare',
@@ -244,7 +244,7 @@ const pages: ContentPage[] = [
       },
       {
         type: 'panels',
-        title: 'What it catches in schools and data centers',
+        title: 'What it catches in schools, data centers, plants and hospitals',
         panels: [
           {
             tag: 'Education',
@@ -257,6 +257,17 @@ const pages: ContentPage[] = [
             title: 'Data centers',
             text: 'An example: 312 BMS alarms that all trace to one cause, a sticking chilled-water valve on CRAH-2. The cooling model predicts supply temperature to ±0.4 °C, so the fix can be checked against the model.',
             link: ['Edviro for data centers', '/solutions/data-centers'],
+          },
+          {
+            tag: 'Manufacturing',
+            title: 'Plants and production sites',
+            text: 'An example: a compressor short cycling, an early sign it’s starting to fail. Edviro flags it so your team can schedule the repair before it causes downtime, and it stops the wasted energy that comes with it.',
+          },
+          {
+            tag: 'Healthcare',
+            title: 'Hospitals and clinics',
+            text: 'An isolation room or OR trending toward neutral pressure, or a vaccine cooler outside 2–8 °C. In our medical office example, night load on the main meter is up 31% over 7 days.',
+            link: ['Edviro for healthcare', '/solutions/healthcare'],
           },
         ],
       },
