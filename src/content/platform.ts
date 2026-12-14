@@ -100,7 +100,7 @@ const pages: ContentPage[] = [
       },
       {
         type: 'panels',
-        title: 'What it looks like in schools and data centers',
+        title: 'What it looks like in schools, data centers, plants and hospitals',
         panels: [
           {
             tag: 'Education',
@@ -113,6 +113,17 @@ const pages: ContentPage[] = [
             title: 'Data centers',
             text: 'Edviro models cooling to ±0.4 °C in our Pod 3 example, so you can see how much more load a pod can carry before you add racks. In the same example, 312 BMS alarms trace back to a single sticking valve on CRAH-2.',
             link: ['Edviro for data centers', '/solutions/data-centers'],
+          },
+          {
+            tag: 'Manufacturing',
+            title: 'Plants and production sites',
+            text: 'Plants run on shifts, and a lot of waste happens when the line is down. Edviro reads the meters and BMS you already have and flags air handlers and exhaust fans still running through a weekend shutdown, with the resolution drafted for your maintenance team to approve.',
+          },
+          {
+            tag: 'Healthcare',
+            title: 'Hospitals and clinics',
+            text: 'Edviro reads the BMS and temperature loggers a hospital already has and flags an isolation room or vaccine cooler drifting out of range, with the resolution drafted for your team to approve. In our medical office example, night load on the main meter is up 31% over 7 days.',
+            link: ['Edviro for healthcare', '/solutions/healthcare'],
           },
         ],
       },

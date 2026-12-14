@@ -166,7 +166,7 @@ usePageSeo({
         <div
           v-else-if="section.type === 'panels'"
           class="panels"
-          :style="{ gridTemplateColumns: `repeat(${section.panels.length}, 1fr)` }"
+          :style="{ gridTemplateColumns: `repeat(${section.panels.length === 4 ? 2 : section.panels.length}, 1fr)` }"
         >
           <div v-for="panel in section.panels" :key="panel.title" class="panel">
             <span v-if="panel.tag" class="free">{{ panel.tag }}</span>
