@@ -68,7 +68,7 @@ const pages: ContentPage[] = [
           {
             tag: 'Founding GTM',
             title: 'Ethan Kim',
-            text: 'Ethan leads go-to-market strategy and initiatives at Edviro. He has an extensive history working with Fortune 100 clients, identifying the segments of their businesses that matter most. At Edviro, he finds the school districts, plants and data centers paying for energy they don’t need, and turns that first call into a signed contract.',
+            text: 'Ethan leads go-to-market strategy and initiatives at Edviro. He has an extensive history working with a unique range of clients, from US government and military agencies to Fortune 100 technology and finance companies.',
           },
         ],
       },
