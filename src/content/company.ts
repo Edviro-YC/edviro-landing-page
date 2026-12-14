@@ -17,7 +17,7 @@ const pages: ContentPage[] = [
       label: 'About',
       title: 'About Edviro',
       lede: 'Edviro started with one high school’s facilities team in Northern California. We’re based in San Francisco and are part of Y Combinator’s Summer 2026 batch.',
-      secondary: ['Meet the founders', '#team'],
+      secondary: ['Meet the Founding Team', '#team'],
     },
     sections: [
       {
