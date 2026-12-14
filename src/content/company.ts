@@ -1,4 +1,6 @@
 import foundersAtYc from '@/assets/img/founders-yc.jpg'
+import hurshPhoto from '@/assets/img/team/hursh-shah.jpg'
+import tanujPhoto from '@/assets/img/team/tanuj-siripurapu.jpg'
 import { BUILDINGS_ON_EDVIRO } from '@/seo/site'
 import type { ContentPage } from './types'
 
@@ -58,11 +60,13 @@ const pages: ContentPage[] = [
           {
             tag: 'Founder and CEO',
             title: 'Hursh Shah',
+            photo: hurshPhoto,
             text: 'Hursh started Edviro working alongside school facilities teams. Before that he co-authored a NeurIPS 2024 workshop paper on quantum vision transformers for MRI analysis, and at 16 he co-founded an AR aircraft-inspection startup, where he led AI and edge computing.',
           },
           {
             tag: 'Co-founder and CTO',
             title: 'Tanuj Siripurapu',
+            photo: tanujPhoto,
             text: 'Tanuj has been programming since he was nine. At RTX he worked on low-latency neural-network inference on FPGA hardware for RF signal classification. He leads Edviro’s integrations and deployment engineering.',
           },
           {

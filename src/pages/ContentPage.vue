@@ -160,6 +160,15 @@ usePageSeo({
               <i>→</i>
             </SiteLink>
             <div v-else class="tile">
+              <img
+                v-if="card.photo"
+                class="tile-photo"
+                :src="card.photo"
+                :alt="`Portrait of ${card.title}`"
+                width="72"
+                height="72"
+                loading="lazy"
+              />
               <small v-if="card.tag">{{ card.tag }}</small>
               <b>{{ card.title }}</b>
               <span v-if="card.text">{{ card.text }}</span>

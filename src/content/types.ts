@@ -27,7 +27,7 @@ export type Section =
   | (SectionBase & { type: 'steps'; steps: { title: string; text: string; tag?: string }[] })
   | (SectionBase & {
       type: 'cards'
-      cards: { title: string; text?: string; href?: string; tag?: string }[]
+      cards: { title: string; text?: string; href?: string; tag?: string; photo?: string }[]
     })
   | (SectionBase & {
       type: 'panels'
