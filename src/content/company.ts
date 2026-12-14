@@ -65,6 +65,11 @@ const pages: ContentPage[] = [
             title: 'Tanuj Siripurapu',
             text: 'Tanuj has been programming since he was nine. At RTX he worked on low-latency neural-network inference on FPGA hardware for RF signal classification. He leads Edviro’s integrations and deployment engineering.',
           },
+          {
+            tag: 'Founding GTM',
+            title: 'Ethan Kim',
+            text: 'Ethan leads go-to-market strategy and initiatives at Edviro. He has an extensive history working with Fortune 100 clients, identifying the segments of their businesses that matter most. At Edviro, he finds the school districts, plants and data centers paying for energy they don’t need, and turns that first call into a signed contract.',
+          },
         ],
       },
       {
