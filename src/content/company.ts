@@ -77,7 +77,7 @@ const pages: ContentPage[] = [
             title: 'Ethan Kim',
             photo: ethanPhoto,
             linkedin: 'https://www.linkedin.com/in/ethanskim',
-            text: 'Ethan leads go-to-market strategy and initiatives at Edviro. He has an extensive history working with a unique range of clients, from US government and military agencies to Fortune 100 technology and finance companies. He also has a range of startup experience ranging from both early and late stage startups.',
+            text: 'Ethan leads go-to-market strategy and initiatives at Edviro. He has an extensive history working with a broad breadth of clients, from US government and military agencies to Fortune 100 technology and finance companies. He also has a range of startup experience spanning early & late stage.',
           },
         ],
       },
