@@ -1,6 +1,7 @@
 import foundersAtYc from '@/assets/img/founders-yc.jpg'
 import hurshPhoto from '@/assets/img/team/hursh-shah.jpg'
 import tanujPhoto from '@/assets/img/team/tanuj-siripurapu.jpg'
+import ethanPhoto from '@/assets/img/team/ethan-kim.jpg'
 import { BUILDINGS_ON_EDVIRO } from '@/seo/site'
 import type { ContentPage } from './types'
 
@@ -72,7 +73,8 @@ const pages: ContentPage[] = [
           {
             tag: 'Founding GTM',
             title: 'Ethan Kim',
-            text: 'Ethan leads go-to-market strategy and initiatives at Edviro. He has an extensive history working with a unique range of clients, from US government and military agencies to Fortune 100 technology and finance companies.',
+            photo: ethanPhoto,
+            text: 'Ethan leads go-to-market strategy and initiatives at Edviro. He has an extensive history working with a unique range of clients, from US government and military agencies to Fortune 100 technology and finance companies. He has also worked at both early and late stage startups.',
           },
         ],
       },
