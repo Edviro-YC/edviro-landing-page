@@ -53,7 +53,7 @@ const pages: ContentPage[] = [
       {
         type: 'cards',
         id: 'team',
-        title: 'The founders',
+        title: 'Founding Team',
         cards: [
           {
             tag: 'Founder and CEO',
